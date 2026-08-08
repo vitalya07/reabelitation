@@ -1,0 +1,312 @@
+
+/* ========================================
+   Header
+   ======================================== */
+
+.header {
+    position: relative;
+    z-index: 100;
+
+    background-color: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 120px;
+}
+
+
+/* ========================================
+   Logo
+   ======================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    flex-shrink: 0;
+}
+
+.logo__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 64px;
+    height: 64px;
+
+    color: var(--color-primary);
+}
+
+.logo__content {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.logo__title {
+    color: var(--color-primary);
+
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.logo__subtitle {
+    color: var(--color-text-light);
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+
+/* ========================================
+   Navigation
+   ======================================== */
+
+.nav {
+    margin-left: auto;
+    margin-right: 50px;
+}
+
+.nav__list {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.nav__link {
+    position: relative;
+
+    display: inline-block;
+
+    color: var(--color-text);
+
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+
+    transition:
+        color 0.2s ease;
+}
+
+.nav__link::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+
+    width: 100%;
+    height: 2px;
+
+    background-color: var(--color-primary);
+
+    transform: scaleX(0);
+    transform-origin: center;
+
+    transition:
+        transform 0.2s ease;
+}
+
+.nav__link:hover {
+    color: var(--color-primary);
+}
+
+.nav__link:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* ========================================
+   Phone
+   ======================================== */
+
+.header__phone {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    flex-shrink: 0;
+
+    color: var(--color-text);
+}
+
+.header__phone-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+
+    border-radius: 14px;
+
+    color: var(--color-white);
+    background-color: var(--color-primary);
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.header__phone:hover .header__phone-icon {
+    background-color: var(--color-primary-dark);
+
+    transform: translateY(-2px);
+}
+
+.header__phone-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.header__phone-number {
+    color: var(--color-text);
+
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.header__phone-text {
+    color: var(--color-text-light);
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+
+/* ========================================
+   Burger
+   ======================================== */
+
+.header__burger {
+    display: none;
+
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+
+    width: 44px;
+    height: 44px;
+
+    margin-left: 20px;
+
+    border-radius: 10px;
+
+    background-color: var(--color-primary-light);
+
+    transition:
+        background-color 0.2s ease;
+}
+
+.header__burger span {
+    display: block;
+
+    width: 22px;
+    height: 2px;
+
+    margin: 0 auto;
+
+    border-radius: 2px;
+
+    background-color: var(--color-primary);
+}
+
+.header__burger:hover {
+    background-color: var(--color-border);
+}
+
+
+/* ========================================
+   Adaptive
+   ======================================== */
+
+@media (max-width: 1200px) {
+
+    .nav {
+        margin-right: 30px;
+    }
+
+    .nav__list {
+        gap: 24px;
+    }
+
+    .nav__link {
+        font-size: 15px;
+    }
+
+    .logo__title {
+        font-size: 23px;
+    }
+
+    .logo__subtitle {
+        font-size: 13px;
+    }
+
+    .header__phone-number {
+        font-size: 18px;
+    }
+
+}
+
+
+@media (max-width: 1050px) {
+
+    .nav {
+        display: none;
+    }
+
+    .header__container {
+        min-height: 90px;
+    }
+
+    .header__burger {
+        display: flex;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .header__container {
+        min-height: 76px;
+    }
+
+    .logo {
+        gap: 9px;
+    }
+
+    .logo__icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .logo__title {
+        font-size: 19px;
+    }
+
+    .logo__subtitle {
+        font-size: 11px;
+    }
+
+    .header__phone {
+        display: none;
+    }
+
+    .header__burger {
+        margin-left: auto;
+    }
+
+}

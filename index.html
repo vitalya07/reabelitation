@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+
+            <a class="logo" href="/" aria-label="Тимур и команда — реабилитация и массаж">
+                <span class="logo__icon" aria-hidden="true">
+                    <!-- Здесь позже будет SVG-логотип -->
+                </span>
+
+                <span class="logo__content">
+                    <span class="logo__title">Тимур и команда</span>
+                    <span class="logo__subtitle">
+                        Реабилитация и массаж<br>
+                        с выездом на дом
+                    </span>
+                </span>
+            </a>
+
+            <nav class="nav" aria-label="Основная навигация">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a class="nav__link" href="#services">Услуги</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a class="nav__link" href="#about">О нас</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a class="nav__link" href="#advantages">Преимущества</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a class="nav__link" href="#reviews">Отзывы</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a class="nav__link" href="#articles">Статьи</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a class="nav__link" href="#contacts">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <a class="header__phone" href="tel:+78908703434">
+                <span class="header__phone-icon" aria-hidden="true">
+                    <!-- Здесь позже будет иконка телефона -->
+                </span>
+
+                <span class="header__phone-content">
+                    <span class="header__phone-number">8 908 703 44 34</span>
+                    <span class="header__phone-text">Пишите, звоните</span>
+                </span>
+            </a>
+
+            <button class="header__burger" type="button" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+<main>
+    <!-- section hero start -->
+    <section class="hero" id="hero">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <div class="hero__badge">
+                    <span class="hero__badge-icon" aria-hidden="true">
+                        <!-- Иконка геолокации -->
+                    </span>
+                    <span>Выезжаем на дом в Челябинске и Копейске</span>
+                </div>
+
+                <h1 class="hero__title">
+                    Реабилитация и массаж
+                    <span>с выездом на дом</span>
+                </h1>
+
+                <p class="hero__description">
+                    Помогаем восстановить подвижность, уменьшить боль
+                    и вернуть качество жизни после травм, операций
+                    и заболеваний. Индивидуальный подход и результат
+                    уже после первого сеанса!
+                </p>
+
+                <div class="hero__actions">
+                    <a class="button button--primary" href="#contacts">
+                        <span class="button__icon" aria-hidden="true">
+                            <!-- Иконка календаря -->
+                        </span>
+                        <span>Записаться на консультацию</span>
+                    </a>
+                    <a
+                        class="button button--secondary"
+                        href="https://vk.ru/timur_and.his_team"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span class="button__icon" aria-hidden="true">
+                            <!-- Иконка VK -->
+                        </span>
+                        <span>Мы ВКонтакте</span>
+                    </a>
+                </div>
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-icon" aria-hidden="true">
+                            <!-- Иконка опыта -->
+                        </span>
+                        <span class="hero__stat-text">
+                            7+ лет опыта работы
+                        </span>
+                    </div>
+                    <span class="hero__stats-divider" aria-hidden="true"></span>
+                    <div class="hero__stat">
+                        <span class="hero__stat-icon" aria-hidden="true">
+                            <!-- Иконка клиентов -->
+                        </span>
+                        <span class="hero__stat-text">
+                            Более 100 довольных клиентов
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <picture class="hero__image">
+                    <source
+                        srcset="assets/img/hero.webp"
+                        type="image/webp"
+                    >
+                    <img
+                        src="assets/img/hero.jpg"
+                        alt="Специалист Тимур проводит реабилитационное занятие с пациентом"
+                        width="700"
+                        height="700"
+                    >
+                </picture>
+            </div>
+        </div>
+        <div class="hero__advantages">
+            <div class="container">
+                <ul class="advantages">
+                    <li class="advantage">
+                        <span class="advantage__icon" aria-hidden="true">
+                            <!-- Иконка дома -->
+                        </span>
+                        <div class="advantage__content">
+                            <h2 class="advantage__title">
+                                Выезд на дом
+                            </h2>
+
+                            <p class="advantage__text">
+                                Приезжаем к вам
+                                в удобное время
+                            </p>
+                        </div>
+                    </li>
+                    <li class="advantage">
+                        <span class="advantage__icon" aria-hidden="true">
+                            <!-- Иконка геолокации -->
+                        </span>
+
+                        <div class="advantage__content">
+                            <h2 class="advantage__title">
+                                Челябинск и Копейск
+                            </h2>
+
+                            <p class="advantage__text">
+                                Работаем во всех районах
+                                городов и выезжаем за город
+                            </p>
+                        </div>
+                    </li>
+                    <li class="advantage">
+                        <span class="advantage__icon" aria-hidden="true">
+                            <!-- Иконка специалиста -->
+                        </span>
+
+                        <div class="advantage__content">
+                            <h2 class="advantage__title">
+                                Индивидуальный подход
+                            </h2>
+
+                            <p class="advantage__text">
+                                Программы под ваши цели
+                                и состояние здоровья
+                            </p>
+                        </div>
+                    </li>
+                    <li class="advantage">
+                        <span class="advantage__icon" aria-hidden="true">
+                            <!-- Иконка результата -->
+                        </span>
+
+                        <div class="advantage__content">
+                            <h2 class="advantage__title">
+                                Работаем на результат
+                            </h2>
+
+                            <p class="advantage__text">
+                                Улучшение самочувствия
+                                уже после первого сеанса
+                            </p>
+                        </div>
+                    </li>
+                    <li class="advantage">
+                        <span class="advantage__icon" aria-hidden="true">
+                            <!-- Иконка календаря -->
+                        </span>
+                        <div class="advantage__content">
+                            <h2 class="advantage__title">
+                                Гибкий график
+                            </h2>
+
+                            <p class="advantage__text">
+                                Подберём удобное
+                                для вас время
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- section hero end -->
+    <!-- section help start -->
+    <section class="help" id="services">
+        <div class="container help__container">
+            <div class="help__header">
+                <span class="help__badge">
+                    С чем помогаем
+                </span>
+                <h2 class="help__title">
+                    Помогаем восстановиться
+                    <span>после травм и заболеваний</span>
+                </h2>
+                <p class="help__description">
+                    Индивидуальная реабилитация с учётом состояния пациента,
+                    его возможностей и целей восстановления.
+                </p>
+            </div>
+            <ul class="help__list">
+                <li class="help-card">
+                    <div class="help-card__top">
+                        <span class="help-card__number">
+                            01
+                        </span>
+                        <span class="help-card__icon" aria-hidden="true">
+                            <!-- SVG иконка мозга -->
+                        </span>
+                    </div>
+                    <h3 class="help-card__title">
+                        После инсульта
+                    </h3>
+                    <p class="help-card__text">
+                        Восстановление двигательных функций
+                        и постепенное возвращение
+                        к повседневной активности.
+                    </p>
+                </li>
+                <li class="help-card">
+                    <div class="help-card__top">
+                        <span class="help-card__number">
+                            02
+                        </span>
+                        <span class="help-card__icon" aria-hidden="true">
+                            <!-- SVG иконка сустава -->
+                        </span>
+                    </div>
+                    <h3 class="help-card__title">
+                        После переломов и операций
+                    </h3>
+                    <p class="help-card__text">
+                        Помощь в восстановлении подвижности
+                        после травм, переломов
+                        и хирургических вмешательств.
+                    </p>
+                </li>
+                <li class="help-card">
+                    <div class="help-card__top">
+                        <span class="help-card__number">
+                            03
+                        </span>
+                        <span class="help-card__icon" aria-hidden="true">
+                            <!-- SVG иконка опорно-двигательного аппарата -->
+                        </span>
+                    </div>
+                    <h3 class="help-card__title">
+                        Суставы и опорно-двигательный аппарат
+                    </h3>
+                    <p class="help-card__text">
+                        Работа с ограничением подвижности,
+                        последствиями травм и заменой суставов.
+                    </p>
+                </li>
+                <li class="help-card">
+                    <div class="help-card__top">
+                        <span class="help-card__number">
+                            04
+                        </span>
+                        <span class="help-card__icon" aria-hidden="true">
+                            <!-- SVG иконка позвоночника -->
+                        </span>
+                    </div>
+                    <h3 class="help-card__title">
+                        Проблемы позвоночника
+                    </h3>
+                    <p class="help-card__text">
+                        Индивидуальная работа при болях
+                        в спине и шее, сколиозе,
+                        сутулости и других нарушениях.
+                    </p>
+
+                </li>
+                <li class="help-card">
+                    <div class="help-card__top">
+                        <span class="help-card__number">
+                            05
+                        </span>
+                        <span class="help-card__icon" aria-hidden="true">
+                            <!-- SVG иконка нервной системы -->
+                        </span>
+                    </div>
+                    <h3 class="help-card__title">
+                        Неврологические заболевания
+                    </h3>
+                    <p class="help-card__text">
+                        Реабилитация при ДЦП, рассеянном
+                        склерозе и других состояниях,
+                        требующих восстановления
+                        двигательных функций.
+                    </p>
+                </li>
+                <li class="help-card">
+                    <div class="help-card__top">
+                        <span class="help-card__number">
+                            06
+                        </span>
+                        <span class="help-card__icon" aria-hidden="true">
+                            <!-- SVG иконка массажа -->
+                        </span>
+                    </div>
+                    <h3 class="help-card__title">
+                        Лечебный массаж
+                    </h3>
+                    <p class="help-card__text">
+                        Классический, спортивный,
+                        лимфодренажный, точечный
+                        и лечебно-оздоровительный массаж.
+                    </p>
+                </li>
+            </ul>
+            <div class="help__bottom">
+                <div class="help__bottom-icon" aria-hidden="true">
+                    <!-- SVG иконка консультации -->
+                </div>
+                <div class="help__bottom-content">
+                    <h3 class="help__bottom-title">
+                        Не нашли свой случай?
+                    </h3>
+                    <p class="help__bottom-text">
+                        Опишите ситуацию — обсудим возможность
+                        помощи по телефону.
+                    </p>
+                </div>
+                <a class="button button--primary help__button" href="#contacts">
+                    <span class="button__icon" aria-hidden="true">
+                        <!-- SVG иконка телефона -->
+                    </span>
+                    <span>
+                        Получить консультацию
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- section help end -->
+    
+</main>
+</body>
+</html>

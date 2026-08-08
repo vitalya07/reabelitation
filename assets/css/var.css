@@ -1,0 +1,18 @@
+:root {
+    /* Основные цвета */
+    --color-primary: #5BA9D6;       /* основной голубой */
+    --color-primary-dark: #3E8FBE;  /* тёмный голубой для hover */
+    --color-primary-light: #EAF6FC; /* очень светлый голубой */
+
+    /* Фон */
+    --color-bg: #F7FBFD;             /* основной фон */
+    --color-white: #FFFFFF;          /* белый */
+
+    /* Текст */
+    --color-text: #263B46;           /* основной текст */
+    --color-text-light: #6B7D86;     /* второстепенный текст */
+
+    /* Дополнительные */
+    --color-border: #DCECF3;         /* границы */
+    --color-success: #67B89A;        /* зелёный акцент */
+}
