@@ -1,0 +1,38 @@
+.feedback {
+    padding: 120px 0;
+}
+.feedback__title {
+    margin: 0 0 20px;
+
+    color: var(--color-text);
+
+    font-size: clamp(40px, 4vw, 58px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+}
+.feedback__title  span {
+     color: var(--color-primary);
+}
+.feedback__box {
+    margin: 0 auto 60px;
+    max-width: 800px;
+}
+.feedback__vk {
+    position: relative;
+    width: 20%;
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 30px;
+        height: 30px;
+        background-image: url('/assets/icons/VK.svg');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.feedback__vk > a {
+    padding-left: 10%;
+}

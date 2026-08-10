@@ -227,7 +227,17 @@
     background-color: var(--color-border);
 }
 
+.burger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
 
+.burger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
 /* ========================================
    Adaptive
    ======================================== */
@@ -273,6 +283,76 @@
 
     .header__burger {
         display: flex;
+    }
+    .burger {
+        display: flex;
+    }
+
+    .header__nav {
+        position: fixed;
+
+        top: 0;
+        right: 0;
+
+        z-index: 100;
+
+        width: min(320px, 85vw);
+        height: 100vh;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+
+        gap: 25px;
+
+        padding: 80px 30px 30px;
+
+        background-color: var(--color-white);
+
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.08);
+
+        transform: translateX(100%);
+
+        visibility: hidden;
+
+        transition:
+            transform 0.3s ease,
+            visibility 0.3s ease;
+    }
+
+
+    /* Открытое меню */
+
+    .header__nav.active {
+        transform: translateX(0);
+
+        visibility: visible;
+    }
+
+
+    /* Ссылки */
+
+    .header__nav-link {
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+
+    /* ========================================
+       Burger → крестик
+       ======================================== */
+
+    .burger.active span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .burger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .burger.active span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
     }
 
 }

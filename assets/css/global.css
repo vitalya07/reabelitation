@@ -6,3 +6,6 @@
 .icons__blue {
     background-color: var(--color-primary) !important;
 }
+body.menu-open {
+    overflow: hidden;
+}
