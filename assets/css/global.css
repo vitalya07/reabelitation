@@ -3,6 +3,11 @@
     margin: 0 auto;
     padding: 0 20px;
 }
+.body__container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
 .icons__blue {
     background-color: var(--color-primary) !important;
 }
